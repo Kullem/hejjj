@@ -1,0 +1,71 @@
+body{
+    background-color: green;
+}
+.h1{
+    color: white;
+    background-color: darkgreen;
+    line-height: 2.5;
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 0 auto;
+    font-size: xxx-large;
+}
+.menu{
+    background-color: palegreen;
+    margin: 0 auto;
+    line-height: 2;
+    text-align: center;
+    word-spacing: 80px;
+    font-size: xx-large;
+}
+.inledning{
+    background-color: antiquewhite;
+    font-size: large;
+    text-align: center;
+    margin: 0 auto;
+}
+.struts_text{
+float: right;
+width: 50%;
+text-align: center;
+color: aquamarine;
+background-color: white;
+height: 500px;
+
+}
+.fagel{
+float: left;
+width: 50%;
+height: 500px;
+}
+.asna_text{
+float: left;
+width: 50%;
+color: aquamarine;
+text-align: center;
+background-color: white;
+height: 500px;
+}
+.asna{
+    float: right;
+    width: 50%;
+    height: 500px;
+}
+.hund{
+    float: left;
+    width: 50%;
+    height: 500px;
+}
+.hund_text{
+    float: right;
+    width: 50%;
+    height: 500px;
+    text-align: center;
+    background-color: white;
+    color: aquamarine;
+}
+.footer{
+    height: 100px;
+    width: 100%;
+    background-color: white;
+}
